@@ -4,25 +4,25 @@
   <ProductDependencies>
   </ProductDependencies>
   <ToolsetDependencies>
-    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="12.0.0-beta.26609.1">
+    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="12.0.0-beta.26610.2">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>0084d8af0b95aeab3f796c0869157ef2371ee947</Sha>
+      <Sha>3fb7dd19405900464a6a5a622b02229bb45a78e1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.GenFacades" Version="12.0.0-beta.26609.1">
+    <Dependency Name="Microsoft.DotNet.GenFacades" Version="12.0.0-beta.26610.2">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>0084d8af0b95aeab3f796c0869157ef2371ee947</Sha>
+      <Sha>3fb7dd19405900464a6a5a622b02229bb45a78e1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XUnitExtensions" Version="12.0.0-beta.26609.1">
+    <Dependency Name="Microsoft.DotNet.XUnitExtensions" Version="12.0.0-beta.26610.2">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>0084d8af0b95aeab3f796c0869157ef2371ee947</Sha>
+      <Sha>3fb7dd19405900464a6a5a622b02229bb45a78e1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.GenAPI" Version="12.0.0-beta.26609.1">
+    <Dependency Name="Microsoft.DotNet.GenAPI" Version="12.0.0-beta.26610.2">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>0084d8af0b95aeab3f796c0869157ef2371ee947</Sha>
+      <Sha>3fb7dd19405900464a6a5a622b02229bb45a78e1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Helix.Sdk" Version="12.0.0-beta.26609.1">
+    <Dependency Name="Microsoft.DotNet.Helix.Sdk" Version="12.0.0-beta.26610.2">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>0084d8af0b95aeab3f796c0869157ef2371ee947</Sha>
+      <Sha>3fb7dd19405900464a6a5a622b02229bb45a78e1</Sha>
     </Dependency>
   </ToolsetDependencies>
 </Dependencies>
