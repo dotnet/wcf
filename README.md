@@ -2,9 +2,9 @@
 
 [![Build Status](https://dev.azure.com/dnceng/internal/_apis/build/status/dotnet/wcf/dotnet.wcf?branchName=master)](https://dev.azure.com/dnceng/internal/_build/latest?definitionId=318&branchName=master)
 
-This repository contains the [.NET Core](http://github.com/dotnet/core) version of the [Windows Communication Foundation](https://msdn.microsoft.com/en-us/library/dd456779.aspx) client libraries.
+This repository contains the [.NET Core](http://github.com/dotnet/core) version of the [Windows Communication Foundation](https://learn.microsoft.com/dotnet/framework/wcf) client libraries.
 
-It's a subset of the .NET Framework version of Windows Communication Foundation and currently supports the same API surface available for Windows 8.1 Store apps. It is used to build .NET Core apps, including [Windows UWP](https://msdn.microsoft.com/en-us/library/windows/apps/dn609832.aspx) and [ASP.NET Core](https://docs.microsoft.com/aspnet/core). These client libraries are suitable for mobile devices or on mid-tier servers to communicate with existing WCF services.
+It's a subset of the .NET Framework version of Windows Communication Foundation and currently supports the same API surface available for Windows 8.1 Store apps. It is used to build .NET Core apps, including [Windows UWP](https://learn.microsoft.com/windows/uwp/get-started/create-uwp-apps) and [ASP.NET Core](https://learn.microsoft.com/aspnet/core). These client libraries are suitable for mobile devices or on mid-tier servers to communicate with existing WCF services.
 
 By targeting .NET Core, WCF now has the opportunity for much wider reach across PCs, laptops, mobile devices, Xbox, HoloLens etc. It can also be ported to other operating systems since it runs on .NET Core, which is adding support for Linux and OS X.
 
@@ -12,7 +12,7 @@ We have deliberately opened the doors to the code early in the process so that y
 
 ## How to Engage, Contribute and Provide Feedback
 
-Some of the best ways to contribute are to try things out, file bugs, and join in design conversations. 
+Some of the best ways to contribute are to try things out, file bugs, and join in design conversations.
 
 Want to get more familiar with what's going on in the code?
 * [Pull requests](https://github.com/dotnet/wcf/pulls): [Open](https://github.com/dotnet/wcf/pulls?q=is%3Aopen+is%3Apr)/[Closed](https://github.com/dotnet/wcf/pulls?q=is%3Apr+is%3Aclosed)
@@ -53,7 +53,7 @@ This repo contains the following library components.
 
 |Component|Description|
 |:--------|:----------|
-|**System.ServiceModel.Primitives**<br>[![NuGet Package](https://img.shields.io/nuget/v/System.ServiceModel.Primitives.svg)](https://www.nuget.org/packages/System.ServiceModel.Primitives)<br>[![NuGet Package](https://img.shields.io/nuget/vpre/System.ServiceModel.Primitives.svg)](https://www.nuget.org/packages/System.ServiceModel.Primitives)|Provides the common types used by all of the WCF libraries.| 
+|**System.ServiceModel.Primitives**<br>[![NuGet Package](https://img.shields.io/nuget/v/System.ServiceModel.Primitives.svg)](https://www.nuget.org/packages/System.ServiceModel.Primitives)<br>[![NuGet Package](https://img.shields.io/nuget/vpre/System.ServiceModel.Primitives.svg)](https://www.nuget.org/packages/System.ServiceModel.Primitives)|Provides the common types used by all of the WCF libraries.|
 |**System.ServiceModel.Http**<br>[![NuGet Package](https://img.shields.io/nuget/v/System.ServiceModel.Http.svg)](https://www.nuget.org/packages/System.ServiceModel.Http)<br>[![NuGet Package](https://img.shields.io/nuget/vpre/System.ServiceModel.Http.svg)](https://www.nuget.org/packages/System.ServiceModel.Http)|Provides the types that permit SOAP messages to be exchanged using Http (example: BasicHttpBinding).|
 |**System.ServiceModel.NetTcp**<br>[![NuGet Package](https://img.shields.io/nuget/v/System.ServiceModel.NetTcp.svg)](https://www.nuget.org/packages/System.ServiceModel.NetTcp)<br>[![NuGet Package](https://img.shields.io/nuget/vpre/System.ServiceModel.NetTcp.svg)](https://www.nuget.org/packages/System.ServiceModel.NetTcp)|Provides the types that permit SOAP messages to be exchanged using TCP (example: NetTcpBinding).|
 |**System.ServiceModel.Duplex**<br>[![NuGet Package](https://img.shields.io/nuget/v/System.ServiceModel.Duplex.svg)](https://www.nuget.org/packages/System.ServiceModel.Duplex)<br>[![NuGet Package](https://img.shields.io/nuget/vpre/System.ServiceModel.Duplex.svg)](https://www.nuget.org/packages/System.ServiceModel.Duplex)|Provides the types that permit 2-way ("duplex") exchanges of messages.<br>This package is deprecated, 6.0 is the last release of this package.|
@@ -82,9 +82,9 @@ There are many .NET related projects on GitHub.
 
 ## The Windows Communication Foundation Story
 
-[Windows Communication Foundation](https://msdn.microsoft.com/en-us/library/dd456779.aspx) has been part of the full .NET Framework for a number of years. Microsoft continues to develop this version and has made the source code available via [Reference Source](https://github.com/microsoft/referencesource).
+[Windows Communication Foundation](https://learn.microsoft.com/dotnet/framework/wcf) has been part of the full .NET Framework for a number of years. Microsoft continues to develop this version and has made the source code available via [Reference Source](https://github.com/microsoft/referencesource).
 
-With the introduction of Windows 8, Microsoft made some of the client-oriented functionality available in the [Windows Store](https://msdn.microsoft.com/en-us/library/hh556233(v=vs.110).aspx). This allowed mobile devices to interact with WCF services that were built with the .NET framework version.
+With the introduction of Windows 8, Microsoft made some of the client-oriented functionality available in the [Windows Store](https://learn.microsoft.com/dotnet/framework/wcf/feature-details/accessing-wcf-services-with-a-windows-store-client-app). This allowed mobile devices to interact with WCF services that were built with the .NET framework version.
 
 This new WCF project differs from these other products in 2 ways. First, it is built on .NET so that it can be used on a wider range of devices and operating system. Second, it is open-source and managed by the [.NET Foundation](http://www.dotnetfoundation.org/projects). Microsoft builds and publishes NuGet packages from the code in this repository.
 

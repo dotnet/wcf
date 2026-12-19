@@ -38,7 +38,7 @@ or on a non-Windows OS:
 ```
 ./build.sh -- /p:SkipTests=true
 ```
-This script builds the product code and produces all the WCF NuGet packages. Even when built on a Windows machine, these packages contain the correct assets for all supported platforms, such as Windows, Linux, OS X, etc.  The packages are created under the `bin\packages` folder.   These are the packages Microsoft ultimately publishes to [NuGet.org](https://www.nuget.org/). 
+This script builds the product code and produces all the WCF NuGet packages. Even when built on a Windows machine, these packages contain the correct assets for all supported platforms, such as Windows, Linux, OS X, etc.  The packages are created under the `bin\packages` folder.   These are the packages Microsoft ultimately publishes to [NuGet.org](https://www.nuget.org/).
 
 By default these scripts normally build the packages and run all the unit tests.  The `/p:SkipTests=true` option simply skips running the unit tests to make the build slightly faster.
 
@@ -106,7 +106,7 @@ WCF packages can be used in both ASP.NET Core and UWP applications. By default, 
 
 For more information about ASP.NET Core applications, see [ASP.NET Core](https://www.asp.net/core).
 
-For more information about UWP applications, see [Getting Started with UWP Apps](https://msdn.microsoft.com/windows/uwp/get-started/universal-application-platform-guide).
+For more information about UWP applications, see [Getting Started with UWP Apps](https://learn.microsoft.com/windows/uwp/get-started/universal-application-platform-guide).
 
 Running unit tests as UWP
 --------------
@@ -137,7 +137,7 @@ src\System.Private.ServiceModel\tools\scripts\StopWCFSelfHostedSvc.cmd
 
 ```
 
-When complete, the results would be found in 
+When complete, the results would be found in
 
 `bin\tests\Windows_NT.AnyCPU.Debug\Security.TransportSecurity.Tests\netcore50\testresults.xml`
 
