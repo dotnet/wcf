@@ -21,6 +21,7 @@ pr:
     - release/6.*
 
 variables:  
+  - template: /eng/common/templates/variables/pool-providers.yml
   - name: _TeamName
     value: WcfCore
   - name: _DotNetArtifactsCategory
@@ -51,6 +52,8 @@ stages:
         MirrorRepo: wcf
         LclSource: lclFilesfromPackage
         LclPackageId: 'LCL-JUNO-PROD-WCF'
+  # Tracks the Helix jobs submitted by this stage and publishes their results.
+  - template: /eng/common/core-templates/job/helix-job-monitor.yml
   - template: /eng/common/templates/jobs/jobs.yml
     parameters:
       enableMicrobuild: true
@@ -129,10 +132,10 @@ stages:
             $(_TestArgs)
             /p:TestJob=Windows
             /p:RunWithCoreWcfService=$($Env:_RunWithCoreWcfService)
+            /p:EnableHelixJobMonitor=true
             /bl:$(Build.SourcesDirectory)/artifacts/log/$(_BuildConfig)/SendToHelix.binlog
           displayName: Windows - Run Helix Tests
           env:
-            SYSTEM_ACCESSTOKEN: $(System.AccessToken)
             HelixAccessToken: $(HelixApiAccessToken)
             XUnitWorkItemTimeout: $(_xUnitWorkItemTimeout)
             RunAsPublic: $(_RunAsPublic)
@@ -197,10 +200,10 @@ stages:
               --projects $(Build.SourcesDirectory)/eng/SendToHelix.proj
               $(_TestArgs)
               /p:TestJob=Linux
+              /p:EnableHelixJobMonitor=true
               /bl:$(Build.SourcesDirectory)/artifacts/log/$(_BuildConfig)/SendToHelix.binlog
             displayName: Linux - Run Helix Tests
             env:
-              SYSTEM_ACCESSTOKEN: $(System.AccessToken)
               ServiceHost: $(_serviceUri)
               RunAsPublic: $(_RunAsPublic)
               RunAsInternal: $(_RunAsInternal)
@@ -265,10 +268,10 @@ stages:
               $(_TestArgs)
               /p:TestJob=MacOS
               /p:RunWithCoreWcfService=$($Env:_RunWithCoreWcfService)
+              /p:EnableHelixJobMonitor=true
               /bl:$(Build.SourcesDirectory)/artifacts/log/$(_BuildConfig)/SendToHelix.binlog
             displayName: MacOS - Run Helix Tests
             env:
-              SYSTEM_ACCESSTOKEN: $(System.AccessToken)
               ServiceHost: $(_serviceUri)
               RunAsPublic: $(_RunAsPublic)
               RunAsInternal: $(_RunAsInternal)
