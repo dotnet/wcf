@@ -12,7 +12,8 @@
     <DotNetCliVersion>$([System.Text.RegularExpressions.Regex]::Match($(GlobalJsonContent), '(%3F&lt;="dotnet": ").*(%3F=")'))</DotNetCliVersion>
 
     <IncludeDotNetCli>true</IncludeDotNetCli>
-    <EnableAzurePipelinesReporter>true</EnableAzurePipelinesReporter>
+    <!-- When the Helix job monitor is enabled, the monitor job publishes test results. -->
+    <EnableAzurePipelinesReporter Condition="'$(EnableHelixJobMonitor)' != 'true'">true</EnableAzurePipelinesReporter>
     <TestRunNamePrefix>$(AGENT_JOBNAME)</TestRunNamePrefix>
     <EnableXUnitReporter>true</EnableXUnitReporter>
   </PropertyGroup>
